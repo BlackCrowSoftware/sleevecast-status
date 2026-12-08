@@ -661,13 +661,18 @@
      "hour": "2026-12-08T02:00Z",
      "up": 1,
      "total": 1
+    },
+    {
+     "hour": "2026-12-08T13:00Z",
+     "up": 1,
+     "total": 1
     }
    ],
    "name": "Console",
    "status": "up",
    "since": "2026-11-13T15:23:37+00:00",
    "detail": "HTTP 302",
-   "ms": 493
+   "ms": 860
   },
   "api": {
    "history": [
@@ -1330,13 +1335,18 @@
      "hour": "2026-12-08T02:00Z",
      "up": 1,
      "total": 1
+    },
+    {
+     "hour": "2026-12-08T13:00Z",
+     "up": 1,
+     "total": 1
     }
    ],
    "name": "API",
    "status": "up",
    "since": "2026-10-30T05:47:33+00:00",
    "detail": "HTTP 200",
-   "ms": 136
+   "ms": 360
   },
   "connect": {
    "history": [
@@ -1999,13 +2009,18 @@
      "hour": "2026-12-08T02:00Z",
      "up": 1,
      "total": 1
+    },
+    {
+     "hour": "2026-12-08T13:00Z",
+     "up": 1,
+     "total": 1
     }
    ],
    "name": "Dock connections",
    "status": "up",
    "since": "2026-10-30T05:47:33+00:00",
    "detail": "HTTP 101",
-   "ms": 132
+   "ms": 336
   },
   "auth": {
    "history": [
@@ -2668,13 +2683,18 @@
      "hour": "2026-12-08T02:00Z",
      "up": 1,
      "total": 1
+    },
+    {
+     "hour": "2026-12-08T13:00Z",
+     "up": 1,
+     "total": 1
     }
    ],
    "name": "Sign-in",
    "status": "up",
    "since": "2026-11-13T15:23:37+00:00",
    "detail": "HTTP 200",
-   "ms": 158
+   "ms": 487
   },
   "get": {
    "history": [
@@ -3337,13 +3357,18 @@
      "hour": "2026-12-08T02:00Z",
      "up": 1,
      "total": 1
+    },
+    {
+     "hour": "2026-12-08T13:00Z",
+     "up": 1,
+     "total": 1
     }
    ],
    "name": "Dock installers",
    "status": "up",
    "since": "2026-10-30T05:47:33+00:00",
    "detail": "HTTP 200",
-   "ms": 105
+   "ms": 381
   },
   "site": {
    "history": [
@@ -4006,15 +4031,20 @@
      "hour": "2026-12-08T02:00Z",
      "up": 1,
      "total": 1
+    },
+    {
+     "hour": "2026-12-08T13:00Z",
+     "up": 1,
+     "total": 1
     }
    ],
    "name": "Website and docs",
    "status": "up",
    "since": "2026-10-30T05:47:33+00:00",
    "detail": "HTTP 200",
-   "ms": 140
+   "ms": 388
   }
  },
- "hour": "2026-12-08T02:00Z",
- "checked": "2026-12-08T02:22:32+00:00"
+ "hour": "2026-12-08T13:00Z",
+ "checked": "2026-12-08T13:32:09+00:00"
 }
